@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/swiss-packing/static/css/main.e6c13ad2.css",
+    "main.js": "/swiss-packing/static/js/main.a76d543e.js",
+    "static/js/453.c2a405f9.chunk.js": "/swiss-packing/static/js/453.c2a405f9.chunk.js",
+    "index.html": "/swiss-packing/index.html",
+    "main.e6c13ad2.css.map": "/swiss-packing/static/css/main.e6c13ad2.css.map",
+    "main.a76d543e.js.map": "/swiss-packing/static/js/main.a76d543e.js.map",
+    "453.c2a405f9.chunk.js.map": "/swiss-packing/static/js/453.c2a405f9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.a76d543e.js"
+  ]
+}
